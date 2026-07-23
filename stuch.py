@@ -3,9 +3,10 @@ Stuchkut language
 By XiaohezAWA
 """
 
-__version__ = "1.0.0-pre1"
+__version__ = "1.0.0"
 __author__ = "XiaohezAWA"
 __title__ = "Stuchkut 1.0.0-pre1"
+__summary__ = """OwO"""
 
 import os
 import sys
