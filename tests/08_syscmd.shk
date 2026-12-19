@@ -1,0 +1,9 @@
+create Task.intro SHOW
+
+sysshell echo hi_from_shell
+switch shellout
+ready SHOW
+run SHOW
+switch shellcode
+ready SHOW
+run SHOW

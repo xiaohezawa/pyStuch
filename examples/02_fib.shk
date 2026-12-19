@@ -1,0 +1,104 @@
+^ 02 递归：用 stamp 当函数算 fib(20)
+
+create Character.int arg
+create Character.int left
+create Character.int right
+create Character.int pairs
+create Character.list saved
+create Character.list results
+create Character.map memo
+
+create Task.intro SHOW
+create Task.set SET
+create Task.drop SUB
+create Task.add PLUS
+create Task.smlr LESS
+create Task.apnd PUSH
+create Task.dlnd POP
+create Task.get PEEK
+
+switch arg
+go SET int 20
+run SET
+
+backstamp FIB
+
+switch arg
+create Task.get TAKE
+go TAKE str results
+go TAKE int 0
+run TAKE
+ready SHOW
+run SHOW
+
+onlystamp FIB
+    clrtsk LESS
+    switch arg
+    ready LESS
+    go LESS int 2
+    ifstamp LESS FIB_LEAF
+
+    clrtsk PUSH
+    go PUSH str saved
+    go PUSH str arg
+    run PUSH
+
+    clrtsk SUB
+    ready SUB
+    go SUB int 1
+    run SUB
+    backstamp FIB
+
+    switch arg
+    clrtsk PEEK
+    go PEEK str saved
+    go PEEK int -1
+    run PEEK
+    clrtsk POP
+    go POP str saved
+    run POP
+
+    clrtsk SUB
+    ready SUB
+    go SUB int 2
+    run SUB
+    backstamp FIB
+
+    switch left
+    clrtsk PEEK
+    go PEEK str results
+    go PEEK int -1
+    run PEEK
+    clrtsk POP
+    go POP str results
+    run POP
+
+    switch right
+    clrtsk PEEK
+    go PEEK str results
+    go PEEK int -1
+    run PEEK
+    clrtsk POP
+    go POP str results
+    run POP
+
+    switch left
+    clrtsk PLUS
+    ready PLUS
+    go PLUS str right
+    run PLUS
+
+    clrtsk PUSH
+    go PUSH str results
+    go PUSH str left
+    run PUSH
+    ret
+endstamp
+
+onlystamp FIB_LEAF
+    clrtsk PUSH
+    go PUSH str results
+    go PUSH str arg
+    run PUSH
+    ret
+endstamp

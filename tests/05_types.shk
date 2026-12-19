@@ -1,0 +1,44 @@
+create Character.list nums
+create Character.map conf
+create Character.str label
+create Character.int idx
+create Character.int count
+
+create Task.apnd PUSH
+create Task.setm PUT
+create Task.get TAKE
+create Task.size SZ
+create Task.intro SHOW
+
+go PUSH str nums
+go PUSH int 7
+run PUSH
+go PUSH str nums
+go PUSH int 9
+run PUSH
+
+switch idx
+go TAKE str nums
+go TAKE int -1
+run TAKE
+ready SHOW
+run SHOW
+
+go PUT str conf
+go PUT str owner
+go PUT str stuch
+run PUT
+
+switch label
+go TAKE str conf
+go TAKE str owner
+run TAKE
+ready SHOW
+run SHOW
+
+switch count
+ready SZ
+go SZ str nums
+run SZ
+ready SHOW
+run SHOW

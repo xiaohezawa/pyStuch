@@ -1,0 +1,16 @@
+create Character.str text
+create Character.int len
+create Task.set SET
+create Task.size SZ
+create Task.intro SHOW
+
+switch text
+go SET str stuchkut
+run SET
+
+switch len
+ready SZ
+go SZ str text
+run SZ
+ready SHOW
+run SHOW

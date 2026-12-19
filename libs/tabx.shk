@@ -1,0 +1,21 @@
+^ stuch 库：导入 seqx，再包一层自己的块
+
+import seqx
+
+create Character.int tab_rows
+create Task.intro tab_show
+create Task.set tab_set
+create Task.add tab_count
+
+onlystamp TAB_RUN
+    clrtsk tab_set
+    clrtsk tab_count
+    switch seq_i
+    go tab_set int 1
+    run tab_set
+    switch seq_end
+    ready tab_count
+    go tab_count int 1
+    run tab_count
+    backstamp SEQ_STEP
+endstamp

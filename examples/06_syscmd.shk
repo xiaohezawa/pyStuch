@@ -1,0 +1,25 @@
+^ 06 调用系统命令：拿标准输出、标准错误和退出码
+
+create Task.intro SHOW
+
+sysshell echo hello from stuch
+switch shellout
+ready SHOW
+run SHOW
+switch shellcode
+ready SHOW
+run SHOW
+
+sysshell this_command_does_not_exist
+switch shellcode
+ready SHOW
+run SHOW
+
+sysrun uname -a
+switch shellout
+ready SHOW
+run SHOW
+
+switch shellerr
+ready SHOW
+run SHOW

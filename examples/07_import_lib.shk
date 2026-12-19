@@ -1,0 +1,29 @@
+^ 07 导入库：先用解释器 libs 里的库，再用同目录的库
+
+import seqx
+import tabx
+import _local_util
+
+create Task.set SET
+
+switch seq_end
+go SET int 3
+run SET
+
+backstamp TAB_RUN
+
+switch seq_i
+go SET int 1
+run SET
+
+switch seq_end
+go SET int 5
+run SET
+
+backstamp SEQ_STEP
+
+switch greet_text
+go SET str hello_local
+run SET
+
+backstamp GREET

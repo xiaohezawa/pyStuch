@@ -1,0 +1,28 @@
+^ 05 窗口：开窗、上色、画矩形和文字、等一会儿再关
+
+usepylib winio
+
+create Character.str key
+create Task.intro SHOW
+
+winopen 480 320 "Stuchkut window"
+winbg 250 250 250
+
+wincolor 40 90 200
+winrect 40 40 200 80
+
+wincolor 20 20 20
+wintext 50 65 "Hello from Stuchkut"
+
+wincolor 200 60 60
+winline 40 200 420 200
+
+winshow
+winwait 600
+
+winkey
+switch key
+ready SHOW
+run SHOW
+
+winclose

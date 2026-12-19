@@ -1,0 +1,27 @@
+create Character.int n
+create Task.intro SHOW
+create Task.set SET
+create Task.add ADD
+create Task.smlr LESS
+
+switch n
+go SET int 0
+run SET
+
+backstamp BUMP
+
+switch n
+ready SHOW
+run SHOW
+
+onlystamp BUMP
+    clrtsk ADD
+    clrtsk LESS
+    switch n
+    ready ADD
+    go ADD int 1
+    run ADD
+    ready LESS
+    go LESS int 3
+    ifstamp LESS BUMP
+endstamp

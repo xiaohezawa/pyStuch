@@ -1,0 +1,4 @@
+import _circ_b
+onlystamp A_BLOCK
+    ret
+endstamp

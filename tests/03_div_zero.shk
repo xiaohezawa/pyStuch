@@ -1,0 +1,15 @@
+create Character.int a
+create Task.set S
+create Task.dvsn D
+
+switch a
+go S int 5
+run S
+
+ready D
+go D int 0
+run D
+
+create Task.intro SHOW
+ready SHOW
+run SHOW

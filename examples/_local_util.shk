@@ -1,0 +1,10 @@
+^ 同目录库：给同文件夹里的程序复用
+
+create Character.str greet_text
+create Task.intro greet_show
+
+onlystamp GREET
+    switch greet_text
+    ready greet_show
+    run greet_show
+endstamp

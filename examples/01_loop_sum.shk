@@ -1,0 +1,38 @@
+^ 01 循环与累加：算 1 加到 10
+
+create Character.int total
+create Character.int i
+create Task.intro SHOW
+create Task.set SET
+create Task.add ADD
+create Task.smlr LESS
+
+switch total
+go SET int 0
+run SET
+switch i
+go SET int 1
+run SET
+
+startstamp LOOP
+    clrtsk ADD
+    clrtsk LESS
+
+    switch total
+    ready ADD
+    go ADD str i
+    run ADD
+
+    switch i
+    ready ADD
+    go ADD int 1
+    run ADD
+
+    ready LESS
+    go LESS int 11
+    ifstamp LESS LOOP
+endstamp
+
+switch total
+ready SHOW
+run SHOW

@@ -1,0 +1,27 @@
+^ stuch 库：给外部程序复用的循环块和辅助 Character
+
+create Character.int seq_i
+create Character.int seq_end
+create Character.int seq_step
+create Task.intro seq_show
+create Task.set seq_set
+create Task.add seq_add
+create Task.smlr seq_less
+
+switch seq_step
+go seq_set int 1
+run seq_set
+
+onlystamp SEQ_STEP
+    clrtsk seq_add
+    clrtsk seq_less
+    switch seq_i
+    ready seq_add
+    go seq_add str seq_step
+    run seq_add
+    ready seq_show
+    run seq_show
+    ready seq_less
+    go seq_less str seq_end
+    ifstamp seq_less SEQ_STEP
+endstamp

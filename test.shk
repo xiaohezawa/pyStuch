@@ -1,5 +1,5 @@
 create Task.intro INTROR
-create Chapter.str shower
+create Character.str shower
 switch shower
 create Task.set SETTER
 go SETTER str "Helloworld"

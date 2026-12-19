@@ -1,0 +1,35 @@
+^ 04 网络：一次 HTTP GET 和一次 POST
+
+usepylib netlib
+
+create Character.str body
+create Character.int length
+create Task.intro SHOW
+create Task.size SZ
+
+switch body
+netget https://example.com
+
+switch length
+ready SZ
+go SZ str body
+run SZ
+ready SHOW
+run SHOW
+
+switch netstatus
+ready SHOW
+run SHOW
+
+switch body
+netpost https://httpbin.org/post "stuch says hi"
+switch length
+ready SZ
+go SZ str body
+run SZ
+ready SHOW
+run SHOW
+
+switch netstatus
+ready SHOW
+run SHOW

@@ -1,0 +1,9 @@
+import tabx
+
+create Task.set SET
+
+switch seq_end
+go SET int 4
+run SET
+
+backstamp TAB_RUN

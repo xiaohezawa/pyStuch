@@ -1,0 +1,45 @@
+^ 03 文件 IO：写、追加、读、看大小、列目录、删除
+
+usepylib fileio
+
+create Character.str text
+create Character.int flag
+create Character.int bytes
+create Character.int count
+create Character.list names
+create Task.intro SHOW
+create Task.size SZ
+
+switch text
+fwrite demo_note.txt "hello stuch"
+fappend demo_note.txt " again"
+fread demo_note.txt
+ready SHOW
+run SHOW
+
+switch flag
+fexists demo_note.txt
+ready SHOW
+run SHOW
+
+switch bytes
+fsize demo_note.txt
+ready SHOW
+run SHOW
+
+switch names
+fdir
+switch count
+ready SZ
+go SZ str names
+run SZ
+ready SHOW
+run SHOW
+
+switch names
+fdelete demo_note.txt
+
+switch flag
+fexists demo_note.txt
+ready SHOW
+run SHOW

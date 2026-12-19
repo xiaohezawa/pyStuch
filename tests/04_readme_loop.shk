@@ -1,0 +1,33 @@
+create Character.int i
+create Character.int sum
+create Task.intro SHOW
+create Task.set SET
+create Task.add ADD
+create Task.smlr LESS
+
+switch i
+go SET int 1
+run SET
+switch sum
+go SET int 0
+run SET
+
+startstamp LOOP
+    clrtsk ADD
+    clrtsk LESS
+    switch sum
+    ready ADD
+    go ADD str i
+    run ADD
+    switch i
+    ready ADD
+    go ADD int 1
+    run ADD
+    ready LESS
+    go LESS int 11
+    ifstamp LESS LOOP
+endstamp
+
+switch sum
+ready SHOW
+run SHOW
