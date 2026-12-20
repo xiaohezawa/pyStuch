@@ -41,7 +41,7 @@ run SHOW
 ## 核心概念
 
 - **Character**：变量，类型有 `Character.str` / `int` / `list` / `map`，旧的 `Chapter.xxx` 写法仍可用。
-- **Task**：内置小函数（`set`、`add`、`get`、`size`…），用 `create Task.<任务名> <你的名字>` 实例化，实例之间互相独立。
+- **Task**：内置小函数（`set`、`add`、`get`、`size`…），用 `create Task.<任务名> <实例名>` 实例化，实例之间互相独立。
 - **Symbol**：语言关键字（`create`、`switch`、`backstamp`…），即每行开头那个词。
 
 同一时刻只有**一个当前变量**：`set`、`add`、`get`、`size` 都写到它上面，`switch` 换它。被 stamp 调起的代码会改当前变量，回到调用点要自己 `switch` 回来。
